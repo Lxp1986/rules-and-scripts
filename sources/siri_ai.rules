@@ -1,0 +1,11 @@
+# Siri / Apple Intelligence network hosts (Apple Support 101555)
+# https://support.apple.com/en-us/101555
+# Siri, search, Private Cloud Compute (PCC), Apple Intelligence Extensions.
+# Keep separate from general Apple, Apple Account and App Store rules.
+# No policy is embedded; select your own policy. Avoid HTTPS interception.
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,apple-relay.apple.com

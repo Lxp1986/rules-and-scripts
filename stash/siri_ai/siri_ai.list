@@ -1,0 +1,9 @@
+# NAME: siri_ai
+# AUTHOR: Lxp1986
+# UPDATED: 2026-12-27
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,apple-relay.apple.com
